@@ -1,0 +1,2025 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>For Shuvo's Pookie Toxic Queen 👑💖</title>
+
+  <!-- Google Fonts: Fredoka, Poppins & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=JetBrains+Mono:wght@400;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS & ROMANTIC PASTEL THEME
+       ========================================================================== */
+    :root {
+      --bg-blush: #ffe4ec;
+      --bg-rose: #ffc2d1;
+      --bg-cream: #fff8f0;
+      --glass-bg: rgba(255, 255, 255, 0.72);
+      --glass-border: rgba(255, 255, 255, 0.85);
+      --primary-rose: #ff4d79;
+      --primary-rose-dark: #e03561;
+      --soft-pink: #ff8fab;
+      --deep-berry: #591c34;
+      --muted-berry: #8a4a63;
+      --gold-accent: #ffb703;
+      --danger-red: #e63946;
+      --success-mint: #10b981;
+      --shadow-rose: 0 22px 55px -12px rgba(224, 53, 97, 0.28);
+      --font-heading: 'Fredoka', sans-serif;
+      --font-body: 'Poppins', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      width: 100%;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      font-family: var(--font-body);
+      color: var(--deep-berry);
+      background: linear-gradient(135deg, var(--bg-blush) 0%, var(--bg-rose) 48%, var(--bg-cream) 100%);
+      background-size: 200% 200%;
+      animation: gradientShift 14s ease infinite;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* ==========================================================================
+       2. AMBIENT FLOATING HEARTS & SPARKLES + CELEBRATION CANVAS
+       ========================================================================== */
+    #ambient-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .floating-particle {
+      position: absolute;
+      bottom: -40px;
+      opacity: 0;
+      animation: floatUp linear infinite;
+      user-select: none;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(0deg) scale(0.8);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.65;
+      }
+      85% {
+        opacity: 0.55;
+      }
+      100% {
+        transform: translateY(-112vh) rotate(360deg) scale(1.15);
+        opacity: 0;
+      }
+    }
+
+    #celebration-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    /* ==========================================================================
+       3. MAIN STAGE & FROSTED GLASSMORPHISM CARD
+       ========================================================================== */
+    .app-wrapper {
+      position: relative;
+      z-index: 10;
+      min-height: 100dvh;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 16px 76px;
+    }
+
+    .glass-card {
+      width: 100%;
+      max-width: 520px;
+      background: var(--glass-bg);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 2px solid var(--glass-border);
+      border-radius: 28px;
+      box-shadow: var(--shadow-rose);
+      padding: 28px 24px 32px;
+      text-align: center;
+      position: relative;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.45s ease,
+                  border-color 0.35s ease;
+    }
+
+    @media (min-width: 640px) {
+      .glass-card {
+        padding: 36px 38px 40px;
+      }
+    }
+
+    .glass-card.angry-mode {
+      background: rgba(255, 232, 236, 0.86);
+      border-color: rgba(230, 57, 70, 0.55);
+      box-shadow: 0 22px 55px -10px rgba(230, 57, 70, 0.35);
+    }
+
+    .glass-card.celebrate-mode {
+      background: rgba(255, 250, 252, 0.84);
+      border-color: rgba(255, 183, 3, 0.7);
+      box-shadow: 0 25px 65px -10px rgba(255, 77, 121, 0.42);
+    }
+
+    /* Stage transition animation */
+    .stage-content {
+      animation: stageEnter 0.48s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes stageEnter {
+      0% {
+        opacity: 0;
+        transform: translateY(16px) scale(0.97);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    /* ==========================================================================
+       4. CUSTOM SVG PANDA MASCOT & STATE ANIMATIONS
+       ========================================================================== */
+    .panda-stage {
+      position: relative;
+      width: 185px;
+      height: 185px;
+      margin: 0 auto 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .panda-svg {
+      width: 180px;
+      height: 180px;
+      overflow: visible;
+      transform-origin: center bottom;
+    }
+
+    /* State 1: Idle / Cute Bounce */
+    .panda-idle {
+      animation: pandaCuteBounce 2.6s ease-in-out infinite;
+    }
+
+    @keyframes pandaCuteBounce {
+      0%, 100% { transform: translateY(0) rotate(0deg) scale(1, 1); }
+      35% { transform: translateY(-9px) rotate(-2deg) scale(0.98, 1.03); }
+      70% { transform: translateY(-6px) rotate(2deg) scale(0.99, 1.02); }
+    }
+
+    /* State 2: Angry Shake & Comic Vein Pulse */
+    .panda-angry {
+      animation: pandaAngryShake 0.36s ease-in-out infinite;
+    }
+
+    @keyframes pandaAngryShake {
+      0%, 100% { transform: translateX(0) rotate(0deg); }
+      20% { transform: translateX(-6px) rotate(-4deg); }
+      40% { transform: translateX(6px) rotate(4deg); }
+      60% { transform: translateX(-5px) rotate(-3deg); }
+      80% { transform: translateX(5px) rotate(3deg); }
+    }
+
+    .anger-vein {
+      transform-origin: 146px 56px;
+      animation: veinPulse 0.65s ease-in-out infinite alternate;
+    }
+
+    @keyframes veinPulse {
+      from { transform: scale(0.85); opacity: 0.75; }
+      to { transform: scale(1.22); opacity: 1; }
+    }
+
+    /* State 3: Happy / Dancing Celebration */
+    .panda-happy {
+      animation: pandaHappyDance 0.78s ease-in-out infinite;
+    }
+
+    @keyframes pandaHappyDance {
+      0%, 100% { transform: translateY(0) rotate(-6deg) scale(1.03, 0.96); }
+      25% { transform: translateY(-16px) rotate(0deg) scale(0.97, 1.05); }
+      50% { transform: translateY(0) rotate(6deg) scale(1.03, 0.96); }
+      75% { transform: translateY(-16px) rotate(0deg) scale(0.97, 1.05); }
+    }
+
+    .happy-arm-left {
+      transform-origin: 55px 128px;
+      animation: waveLeft 0.78s ease-in-out infinite;
+    }
+
+    .happy-arm-right {
+      transform-origin: 145px 128px;
+      animation: waveRight 0.78s ease-in-out infinite;
+    }
+
+    @keyframes waveLeft {
+      0%, 100% { transform: rotate(-28deg); }
+      50% { transform: rotate(15deg); }
+    }
+
+    @keyframes waveRight {
+      0%, 100% { transform: rotate(28deg); }
+      50% { transform: rotate(-15deg); }
+    }
+
+    .panda-floating-heart {
+      animation: miniHeartRise 1.6s ease-out infinite;
+    }
+    .panda-floating-heart.delay-1 { animation-delay: 0.5s; }
+    .panda-floating-heart.delay-2 { animation-delay: 1.05s; }
+
+    @keyframes miniHeartRise {
+      0% { transform: translateY(0) scale(0.6); opacity: 0; }
+      30% { opacity: 1; }
+      100% { transform: translateY(-34px) scale(1.15); opacity: 0; }
+    }
+
+    /* ==========================================================================
+       5. TYPOGRAPHY & STORY ELEMENTS
+       ========================================================================== */
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 77, 121, 0.12);
+      color: var(--primary-rose-dark);
+      font-family: var(--font-heading);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 12px;
+    }
+
+    .badge-pill.angry-badge {
+      background: rgba(230, 57, 70, 0.16);
+      color: #b91c1c;
+    }
+
+    h1, h2 {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      line-height: 1.24;
+      color: var(--deep-berry);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: clamp(1.55rem, 4.5vw, 2.05rem);
+    }
+
+    h2 {
+      font-size: clamp(1.38rem, 4vw, 1.78rem);
+    }
+
+    .story-text {
+      font-size: clamp(0.96rem, 2.8vw, 1.06rem);
+      line-height: 1.68;
+      color: var(--muted-berry);
+      margin-bottom: 24px;
+    }
+
+    .story-highlight {
+      color: var(--primary-rose-dark);
+      font-weight: 600;
+    }
+
+    /* Step progress dots for Stage 2 */
+    .step-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .step-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(255, 77, 121, 0.24);
+      transition: all 0.3s ease;
+    }
+
+    .step-dot.active {
+      width: 28px;
+      background: var(--primary-rose);
+    }
+
+    .step-dot.completed {
+      background: var(--soft-pink);
+    }
+
+    /* Final Romantic Letter Box */
+    .love-letter-box {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.85), rgba(255, 232, 240, 0.85));
+      border: 1.5px solid rgba(255, 143, 171, 0.45);
+      border-radius: 20px;
+      padding: 20px 18px;
+      margin: 16px 0 22px;
+      text-align: left;
+      box-shadow: inset 0 2px 12px rgba(255, 77, 121, 0.08);
+    }
+
+    .love-letter-box p {
+      font-size: 0.95rem;
+      line-height: 1.68;
+      color: var(--deep-berry);
+      margin-bottom: 10px;
+    }
+
+    .love-letter-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .letter-signature {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 1.08rem;
+      color: var(--primary-rose-dark);
+      text-align: right;
+      margin-top: 12px;
+    }
+
+    /* ==========================================================================
+       6. BUTTONS & INTERACTIVE CONTROLS
+       ========================================================================== */
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 8px;
+    }
+
+    .btn {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 1.05rem;
+      padding: 13px 26px;
+      border-radius: 18px;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1),
+                  box-shadow 0.22s ease,
+                  background 0.22s ease;
+      user-select: none;
+    }
+
+    .btn:active {
+      transform: scale(0.95);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ff5d8f 0%, #ff3366 100%);
+      color: #ffffff;
+      box-shadow: 0 10px 24px -6px rgba(255, 51, 102, 0.5);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 14px 28px -6px rgba(255, 51, 102, 0.6);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.88);
+      color: var(--deep-berry);
+      border: 1.5px solid rgba(255, 143, 171, 0.5);
+      box-shadow: 0 6px 16px rgba(89, 28, 52, 0.08);
+    }
+
+    .btn-secondary:hover {
+      background: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .btn-danger-outline {
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--danger-red);
+      border: 1.5px solid rgba(230, 57, 70, 0.35);
+    }
+
+    .btn-danger-outline:hover {
+      background: #fff1f2;
+    }
+
+    .btn-subtle {
+      background: transparent;
+      color: var(--muted-berry);
+      font-size: 0.9rem;
+      padding: 9px 16px;
+      border: 1px dashed rgba(138, 74, 99, 0.35);
+    }
+
+    .btn-subtle:hover {
+      background: rgba(255, 255, 255, 0.55);
+      color: var(--deep-berry);
+    }
+
+    /* Runaway NO Button styling when detached to fixed viewport coordinates */
+    .btn-runaway-active {
+      position: fixed !important;
+      z-index: 40;
+      transition: left 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+                  top 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.2s ease !important;
+      box-shadow: 0 10px 25px rgba(230, 57, 70, 0.28) !important;
+      background: #ffffff !important;
+    }
+
+    .begging-bubble {
+      display: inline-block;
+      background: rgba(255, 240, 245, 0.95);
+      border: 1.5px solid rgba(255, 77, 121, 0.35);
+      color: var(--primary-rose-dark);
+      font-family: var(--font-heading);
+      font-size: 0.95rem;
+      padding: 8px 16px;
+      border-radius: 16px;
+      margin-bottom: 16px;
+      animation: popBubble 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    @keyframes popBubble {
+      0% { transform: scale(0.85); opacity: 0.4; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* ==========================================================================
+       7. FLOATING CORNER CONTROLS (AUDIO MUTE & ADMIN LOCK)
+       ========================================================================== */
+    .corner-btn {
+      position: fixed;
+      bottom: 18px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1.5px solid rgba(255, 255, 255, 0.9);
+      color: var(--deep-berry);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(89, 28, 52, 0.14);
+      z-index: 50;
+      transition: transform 0.2s ease, background 0.2s ease, opacity 0.3s ease;
+    }
+
+    .corner-btn:hover {
+      transform: scale(1.08);
+      background: #ffffff;
+    }
+
+    #audio-toggle-btn {
+      left: 18px;
+    }
+
+    #audio-toggle-btn.hidden {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+    }
+
+    #admin-lock-btn {
+      right: 18px;
+      opacity: 0.72;
+    }
+
+    #admin-lock-btn:hover {
+      opacity: 1;
+    }
+
+    /* ==========================================================================
+       8. PASSWORD-PROTECTED ADMIN MODAL & DASHBOARD
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(45, 12, 26, 0.52);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+      animation: fadeInModal 0.25s ease forwards;
+    }
+
+    @keyframes fadeInModal {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .admin-modal {
+      width: 100%;
+      max-width: 680px;
+      max-height: 88dvh;
+      overflow-y: auto;
+      background: #fffafc;
+      border: 2px solid #ffd6e0;
+      border-radius: 26px;
+      box-shadow: 0 28px 70px rgba(45, 12, 26, 0.35);
+      padding: 24px;
+      text-align: left;
+    }
+
+    .admin-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1.5px solid #ffe4ec;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+
+    .admin-header h3 {
+      font-family: var(--font-heading);
+      font-size: 1.32rem;
+      color: var(--deep-berry);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .close-modal-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: none;
+      background: #ffe4ec;
+      color: var(--deep-berry);
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .password-box {
+      max-width: 340px;
+      margin: 16px auto;
+      text-align: center;
+    }
+
+    .password-input {
+      width: 100%;
+      font-family: var(--font-mono);
+      font-size: 1.25rem;
+      letter-spacing: 6px;
+      text-align: center;
+      padding: 12px 16px;
+      border-radius: 14px;
+      border: 2px solid #ffc2d1;
+      background: #ffffff;
+      color: var(--deep-berry);
+      margin: 12px 0;
+      outline: none;
+    }
+
+    .password-input:focus {
+      border-color: var(--primary-rose);
+    }
+
+    .error-msg {
+      color: var(--danger-red);
+      font-size: 0.86rem;
+      font-weight: 500;
+      min-height: 20px;
+      margin-bottom: 10px;
+    }
+
+    /* Admin Dashboard Status & Metrics */
+    .status-banner {
+      padding: 16px 18px;
+      border-radius: 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .status-banner.waiting {
+      background: #fff8eb;
+      border: 1.5px solid #fde68a;
+      color: #92400e;
+    }
+
+    .status-banner.accepted {
+      background: linear-gradient(135deg, #ecfdf5 0%, #ffe4ec 100%);
+      border: 1.5px solid #6ee7b7;
+      color: #065f46;
+    }
+
+    .status-title {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .status-time {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      opacity: 0.9;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    @media (max-width: 520px) {
+      .metrics-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .metric-card {
+      background: #ffffff;
+      border: 1.5px solid #ffe4ec;
+      border-radius: 16px;
+      padding: 14px;
+      text-align: center;
+    }
+
+    .metric-value {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--primary-rose-dark);
+      line-height: 1.2;
+    }
+
+    .metric-label {
+      font-size: 0.78rem;
+      color: var(--muted-berry);
+      margin-top: 4px;
+      font-weight: 500;
+    }
+
+    .admin-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .admin-toolbar h4 {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      color: var(--deep-berry);
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn-sm {
+      font-family: var(--font-body);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 10px;
+      border: 1.5px solid #ffc2d1;
+      background: #ffffff;
+      color: var(--deep-berry);
+      cursor: pointer;
+    }
+
+    .btn-sm:hover {
+      background: #ffe4ec;
+    }
+
+    .btn-sm.danger {
+      border-color: #fecdd3;
+      color: #be123c;
+    }
+
+    .btn-sm.danger.confirming {
+      background: #e11d48;
+      color: #ffffff;
+      border-color: #e11d48;
+    }
+
+    .log-list {
+      background: #ffffff;
+      border: 1.5px solid #ffe4ec;
+      border-radius: 16px;
+      max-height: 290px;
+      overflow-y: auto;
+    }
+
+    .log-item {
+      padding: 11px 14px;
+      border-bottom: 1px solid #fff0f4;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.84rem;
+    }
+
+    .log-item:last-child {
+      border-bottom: none;
+    }
+
+    .log-left {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .log-event-name {
+      font-weight: 600;
+      color: var(--deep-berry);
+    }
+
+    .log-meta {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 0.74rem;
+      color: var(--muted-berry);
+    }
+
+    .device-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      padding: 3px 8px;
+      border-radius: 8px;
+      background: #fff0f5;
+      color: var(--primary-rose-dark);
+      border: 1px solid #ffc2d1;
+    }
+
+    .empty-logs {
+      padding: 28px 16px;
+      text-align: center;
+      color: var(--muted-berry);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Ambient Hearts & Sparkles Layer -->
+  <div id="ambient-layer" aria-hidden="true"></div>
+
+  <!-- Full-Screen Celebration Canvas (Fireworks + Heart Confetti) -->
+  <canvas id="celebration-canvas" aria-hidden="true"></canvas>
+
+  <!-- Main Centered Story Card -->
+  <main class="app-wrapper">
+    <section id="story-card" class="glass-card" aria-live="polite">
+      <!-- Dynamic stage content injected by JS -->
+    </section>
+  </main>
+
+  <!-- Discreet Bottom-Left Audio Mute/Unmute Toggle -->
+  <button id="audio-toggle-btn" class="corner-btn hidden" title="Mute / Unmute Romantic Music" aria-label="Toggle Background Music">
+    <svg id="audio-icon-on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+      <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+    </svg>
+    <svg id="audio-icon-off" style="display:none;" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+      <line x1="23" y1="9" x2="17" y2="15"></line>
+      <line x1="17" y1="9" x2="23" y2="15"></line>
+    </svg>
+  </button>
+
+  <!-- Discreet Bottom-Right Admin Lock Button -->
+  <button id="admin-lock-btn" class="corner-btn" title="Admin Panel" aria-label="Open Admin Panel">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+    </svg>
+  </button>
+
+  <!-- Password-Protected Admin Panel Modal -->
+  <div id="admin-modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title">
+    <div class="admin-modal">
+      <div class="admin-header">
+        <h3 id="admin-modal-title">👑 Shuvo's Admin Monitor</h3>
+        <button id="close-admin-btn" class="close-modal-btn" aria-label="Close Admin Modal">✕</button>
+      </div>
+
+      <!-- Password Gate View -->
+      <div id="admin-auth-view" class="password-box">
+        <p style="font-size: 0.92rem; color: var(--muted-berry);">
+          Enter the secret passcode to view Pookie Toxic Queen's live activity & proposal answer.
+        </p>
+        <form id="admin-login-form">
+          <input
+            type="password"
+            id="admin-password-input"
+            class="password-input"
+            maxlength="8"
+            placeholder="••••"
+            inputmode="numeric"
+            autocomplete="off"
+            required
+          />
+          <div id="admin-error-msg" class="error-msg"></div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Unlock Dashboard 🔓</button>
+        </form>
+      </div>
+
+      <!-- Authenticated Dashboard View -->
+      <div id="admin-dashboard-view" style="display: none;">
+        <div id="admin-status-banner" class="status-banner waiting">
+          <div>
+            <div id="admin-status-title" class="status-title">⏳ Awaiting her answer...</div>
+            <div id="admin-status-sub" class="status-time">She hasn't clicked YES on the final proposal yet.</div>
+          </div>
+          <span id="admin-cloud-badge" class="device-tag">Synced</span>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div id="metric-total" class="metric-value">0</div>
+            <div class="metric-label">Total Recorded Events</div>
+          </div>
+          <div class="metric-card">
+            <div id="metric-dodges" class="metric-value">0</div>
+            <div class="metric-label">NO Button Dodges</div>
+          </div>
+          <div class="metric-card">
+            <div id="metric-rejects" class="metric-value">0</div>
+            <div class="metric-label">Identity Check Rejections</div>
+          </div>
+        </div>
+
+        <div class="admin-toolbar">
+          <h4>Chronological Activity Timeline</h4>
+          <div class="toolbar-actions">
+            <button type="button" id="admin-refresh-btn" class="btn-sm">↻ Refresh</button>
+            <button type="button" id="admin-reset-btn" class="btn-sm danger">🗑 Reset Logs</button>
+          </div>
+        </div>
+
+        <div id="admin-log-list" class="log-list">
+          <div class="empty-logs">Loading activity logs...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Logic & Persistent Cloud Storage -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import {
+      getFirestore,
+      collection,
+      doc,
+      getDoc,
+      setDoc,
+      addDoc,
+      getDocs,
+      deleteDoc,
+      onSnapshot
+    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    /* ==========================================================================
+       1. PERSISTENT BACKEND STORAGE (FIREBASE FIRESTORE + AUTH GUARD)
+       ========================================================================== */
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'pookie-toxic-queen-proposal';
+    let db = null;
+    let auth = null;
+    let currentUser = null;
+    let localFallbackLogs = [];
+    let isAdminUnlocked = false;
+    let unsubscribeLogs = null;
+
+    // Detect Mobile vs Desktop accurately
+    function getDeviceType() {
+      const ua = navigator.userAgent || '';
+      const isMobileUA = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(ua);
+      const isNarrow = window.innerWidth <= 768;
+      return (isMobileUA || isNarrow) ? 'Mobile' : 'Desktop';
+    }
+
+    function formatExactTimestamp(isoString) {
+      try {
+        const d = new Date(isoString);
+        return d.toLocaleString('en-US', {
+          year: 'numeric',
+          month: 'short',
+          day: '2-digit',
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit',
+          hour12: true
+        });
+      } catch {
+        return isoString;
+      }
+    }
+
+    async function initBackend() {
+      try {
+        if (typeof __firebase_config === 'undefined') return;
+        const firebaseConfig = JSON.parse(__firebase_config);
+        const app = initializeApp(firebaseConfig);
+        auth = getAuth(app);
+        db = getFirestore(app);
+
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          const cred = await signInWithCustomToken(auth, __initial_auth_token);
+          currentUser = cred.user;
+        } else {
+          const cred = await signInAnonymously(auth);
+          currentUser = cred.user;
+        }
+
+        // Ensure backend admin config document exists with password '1111'
+        const configRef = doc(db, 'artifacts', appId, 'public', 'data', 'proposal_config', 'admin_auth');
+        const configSnap = await getDoc(configRef);
+        if (!configSnap.exists()) {
+          await setDoc(configRef, { passcode: '1111', createdAt: new Date().toISOString() });
+        }
+
+        // Start real-time listener for shared cross-device admin tracking
+        const logsCol = collection(db, 'artifacts', appId, 'public', 'data', 'proposal_events');
+        unsubscribeLogs = onSnapshot(
+          logsCol,
+          (snapshot) => {
+            const items = [];
+            snapshot.forEach((docSnap) => {
+              items.push({ id: docSnap.id, ...docSnap.data() });
+            });
+            items.sort((a, b) => (a.epochMs || 0) - (b.epochMs || 0));
+            localFallbackLogs = items;
+            if (isAdminUnlocked) {
+              renderAdminDashboard(items);
+            }
+          },
+          (err) => {
+            console.warn('Realtime listener error:', err);
+          }
+        );
+      } catch (err) {
+        console.warn('Backend initialization fallback mode:', err);
+      }
+    }
+
+    async function recordInteraction(eventType, details) {
+      const now = new Date();
+      const payload = {
+        eventType,
+        details,
+        device: getDeviceType(),
+        timestampISO: now.toISOString(),
+        formattedTime: formatExactTimestamp(now.toISOString()),
+        epochMs: now.getTime()
+      };
+
+      localFallbackLogs.push(payload);
+      if (isAdminUnlocked) {
+        renderAdminDashboard(localFallbackLogs);
+      }
+
+      if (!db || !currentUser) return;
+      try {
+        const logsCol = collection(db, 'artifacts', appId, 'public', 'data', 'proposal_events');
+        await addDoc(logsCol, payload);
+      } catch (err) {
+        console.warn('Error saving event to cloud:', err);
+      }
+    }
+
+    async function verifyAdminPasswordBackend(enteredPassword) {
+      const cleanPass = String(enteredPassword || '').trim();
+      if (db && currentUser) {
+        try {
+          const configRef = doc(db, 'artifacts', appId, 'public', 'data', 'proposal_config', 'admin_auth');
+          const snap = await getDoc(configRef);
+          if (snap.exists() && snap.data().passcode) {
+            return cleanPass === String(snap.data().passcode);
+          }
+        } catch (err) {
+          console.warn('Backend password check fallback:', err);
+        }
+      }
+      return cleanPass === '1111';
+    }
+
+    async function fetchLatestLogs() {
+      if (!db || !currentUser) {
+        renderAdminDashboard(localFallbackLogs);
+        return;
+      }
+      try {
+        const logsCol = collection(db, 'artifacts', appId, 'public', 'data', 'proposal_events');
+        const snap = await getDocs(logsCol);
+        const items = [];
+        snap.forEach((d) => items.push({ id: d.id, ...d.data() }));
+        items.sort((a, b) => (a.epochMs || 0) - (b.epochMs || 0));
+        localFallbackLogs = items;
+        renderAdminDashboard(items);
+      } catch (err) {
+        console.warn('Refresh logs error:', err);
+        renderAdminDashboard(localFallbackLogs);
+      }
+    }
+
+    async function resetAllLogs() {
+      localFallbackLogs = [];
+      renderAdminDashboard([]);
+      if (!db || !currentUser) return;
+      try {
+        const logsCol = collection(db, 'artifacts', appId, 'public', 'data', 'proposal_events');
+        const snap = await getDocs(logsCol);
+        const deletions = [];
+        snap.forEach((d) => {
+          deletions.push(deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'proposal_events', d.id)));
+        });
+        await Promise.all(deletions);
+      } catch (err) {
+        console.warn('Reset logs error:', err);
+      }
+    }
+
+    /* ==========================================================================
+       2. ROMANTIC FELT-PIANO & WARM PAD SYNTHESIZER (WEB AUDIO API)
+       ========================================================================== */
+    class RomanticAudioEngine {
+      constructor() {
+        this.ctx = null;
+        this.masterGain = null;
+        this.isPlaying = false;
+        this.isMuted = false;
+        this.loopTimer = null;
+        this.stepIndex = 0;
+
+        // Lush romantic chord progression: Fmaj7 -> Em7 -> Dm7 -> Cmaj7
+        this.chords = [
+          { pad: [174.61, 220.00, 261.63, 329.63], arp: [349.23, 440.00, 523.25, 659.25, 523.25, 440.00] }, // Fmaj7
+          { pad: [164.81, 196.00, 246.94, 293.66], arp: [329.63, 392.00, 493.88, 587.33, 493.88, 392.00] }, // Em7
+          { pad: [146.83, 174.61, 220.00, 261.63], arp: [293.66, 349.23, 440.00, 523.25, 440.00, 349.23] }, // Dm7
+          { pad: [130.81, 196.00, 246.94, 329.63], arp: [261.63, 392.00, 493.88, 659.25, 493.88, 392.00] }  // Cmaj7
+        ];
+      }
+
+      startFadeIn() {
+        if (this.isPlaying) return;
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+
+        if (!this.ctx) {
+          this.ctx = new AudioCtx();
+        }
+        if (this.ctx.state === 'suspended') {
+          this.ctx.resume();
+        }
+
+        this.masterGain = this.ctx.createGain();
+        this.masterGain.gain.setValueAtTime(0.0001, this.ctx.currentTime);
+        this.masterGain.connect(this.ctx.destination);
+
+        // Soft lowpass filter for warm felt-piano intimacy
+        this.filter = this.ctx.createBiquadFilter();
+        this.filter.type = 'lowpass';
+        this.filter.frequency.setValueAtTime(1150, this.ctx.currentTime);
+        this.filter.Q.setValueAtTime(0.7, this.ctx.currentTime);
+        this.filter.connect(this.masterGain);
+
+        // Smooth 2.2s fade in
+        const targetVol = this.isMuted ? 0.0001 : 0.24;
+        this.masterGain.gain.linearRampToValueAtTime(targetVol, this.ctx.currentTime + 2.2);
+
+        this.isPlaying = true;
+        this.stepIndex = 0;
+        this.updateButtonVisibility(true);
+        this.scheduleStep();
+        this.loopTimer = setInterval(() => this.scheduleStep(), 620);
+      }
+
+      scheduleStep() {
+        if (!this.isPlaying || !this.ctx || !this.filter) return;
+        const now = this.ctx.currentTime;
+        const chordIdx = Math.floor(this.stepIndex / 6) % this.chords.length;
+        const noteInChord = this.stepIndex % 6;
+        const currentChord = this.chords[chordIdx];
+
+        // Trigger warm pad on beat 0 of every chord bar
+        if (noteInChord === 0) {
+          currentChord.pad.forEach((freq) => {
+            const osc = this.ctx.createOscillator();
+            const padGain = this.ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, now);
+
+            padGain.gain.setValueAtTime(0.0001, now);
+            padGain.gain.linearRampToValueAtTime(0.065, now + 1.1);
+            padGain.gain.exponentialRampToValueAtTime(0.0008, now + 3.8);
+
+            osc.connect(padGain);
+            padGain.connect(this.filter);
+            osc.start(now);
+            osc.stop(now + 3.9);
+          });
+        }
+
+        // Trigger gentle felt-piano arpeggio note
+        const arpFreq = currentChord.arp[noteInChord];
+        const pianoOsc = this.ctx.createOscillator();
+        const overtoneOsc = this.ctx.createOscillator();
+        const noteGain = this.ctx.createGain();
+
+        pianoOsc.type = 'triangle';
+        pianoOsc.frequency.setValueAtTime(arpFreq, now);
+
+        overtoneOsc.type = 'sine';
+        overtoneOsc.frequency.setValueAtTime(arpFreq * 2, now);
+
+        const overtoneGain = this.ctx.createGain();
+        overtoneGain.gain.setValueAtTime(0.015, now);
+
+        noteGain.gain.setValueAtTime(0.0001, now);
+        noteGain.gain.linearRampToValueAtTime(0.14, now + 0.045);
+        noteGain.gain.exponentialRampToValueAtTime(0.0008, now + 1.85);
+
+        pianoOsc.connect(noteGain);
+        overtoneOsc.connect(overtoneGain);
+        overtoneGain.connect(noteGain);
+        noteGain.connect(this.filter);
+
+        pianoOsc.start(now);
+        overtoneOsc.start(now);
+        pianoOsc.stop(now + 1.9);
+        overtoneOsc.stop(now + 1.9);
+
+        this.stepIndex++;
+      }
+
+      fadeOutAndStop() {
+        if (!this.isPlaying) return;
+        this.isPlaying = false;
+        if (this.loopTimer) {
+          clearInterval(this.loopTimer);
+          this.loopTimer = null;
+        }
+        this.updateButtonVisibility(false);
+
+        if (this.ctx && this.masterGain) {
+          const now = this.ctx.currentTime;
+          this.masterGain.gain.cancelScheduledValues(now);
+          this.masterGain.gain.setValueAtTime(Math.max(this.masterGain.gain.value, 0.001), now);
+          this.masterGain.gain.exponentialRampToValueAtTime(0.0001, now + 1.5);
+        }
+      }
+
+      toggleMute() {
+        this.isMuted = !this.isMuted;
+        const iconOn = document.getElementById('audio-icon-on');
+        const iconOff = document.getElementById('audio-icon-off');
+        if (iconOn && iconOff) {
+          iconOn.style.display = this.isMuted ? 'none' : 'block';
+          iconOff.style.display = this.isMuted ? 'block' : 'none';
+        }
+
+        if (this.ctx && this.masterGain && this.isPlaying) {
+          const now = this.ctx.currentTime;
+          this.masterGain.gain.cancelScheduledValues(now);
+          this.masterGain.gain.linearRampToValueAtTime(this.isMuted ? 0.0001 : 0.24, now + 0.25);
+        }
+      }
+
+      updateButtonVisibility(visible) {
+        const btn = document.getElementById('audio-toggle-btn');
+        if (!btn) return;
+        if (visible) {
+          btn.classList.remove('hidden');
+        } else {
+          btn.classList.add('hidden');
+        }
+      }
+    }
+
+    const romanticAudio = new RomanticAudioEngine();
+
+    /* ==========================================================================
+       3. CUSTOM EXPRESSIVE ANIMATED SVG PANDA MASCOT GENERATOR
+       ========================================================================== */
+    function renderPandaSVG({ mood = 'idle', crown = true, holdHeart = false }) {
+      const animClass =
+        mood === 'angry' ? 'panda-angry' :
+        mood === 'happy' ? 'panda-happy' : 'panda-idle';
+
+      // Crown SVG group
+      const crownSVG = crown ? `
+        <g transform="translate(74, 14)">
+          <polygon points="4,24 10,8 26,18 42,8 48,24" fill="#ffd166" stroke="#e09f3e" stroke-width="2.2" stroke-linejoin="round"/>
+          <circle cx="10" cy="7" r="2.8" fill="#ff4d79"/>
+          <circle cx="26" cy="15" r="3" fill="#ff4d79"/>
+          <circle cx="42" cy="7" r="2.8" fill="#ff4d79"/>
+        </g>
+      ` : '';
+
+      // Face expressions based on mood
+      let faceSVG = '';
+      if (mood === 'idle') {
+        faceSVG = `
+          <!-- Sparkling Cute Eyes -->
+          <ellipse cx="78" cy="84" rx="11" ry="13" fill="#2b1b24" transform="rotate(-8 78 84)"/>
+          <ellipse cx="122" cy="84" rx="11" ry="13" fill="#2b1b24" transform="rotate(8 122 84)"/>
+          <circle cx="78" cy="83" r="5.5" fill="#180d13"/>
+          <circle cx="122" cy="83" r="5.5" fill="#180d13"/>
+          <circle cx="75.5" cy="80.5" r="2.4" fill="#ffffff"/>
+          <circle cx="119.5" cy="80.5" r="2.4" fill="#ffffff"/>
+          <circle cx="80" cy="85.5" r="1.1" fill="#ffffff"/>
+          <circle cx="124" cy="85.5" r="1.1" fill="#ffffff"/>
+          <!-- Rosy Blushing Cheeks -->
+          <ellipse cx="64" cy="98" rx="8.5" ry="5" fill="#ff8fab" opacity="0.72"/>
+          <ellipse cx="136" cy="98" rx="8.5" ry="5" fill="#ff8fab" opacity="0.72"/>
+          <!-- Nose & Warm Smile -->
+          <ellipse cx="100" cy="94" rx="5.5" ry="3.8" fill="#2b1b24"/>
+          <path d="M91 101 Q100 109 109 101" fill="none" stroke="#2b1b24" stroke-width="2.8" stroke-linecap="round"/>
+        `;
+      } else if (mood === 'angry') {
+        faceSVG = `
+          <!-- Red Angry Eyes & Sharp V-Eyebrows -->
+          <ellipse cx="78" cy="86" rx="11" ry="12" fill="#2b1b24"/>
+          <ellipse cx="122" cy="86" rx="11" ry="12" fill="#2b1b24"/>
+          <circle cx="79" cy="86" r="4.5" fill="#ff4d6d"/>
+          <circle cx="121" cy="86" r="4.5" fill="#ff4d6d"/>
+          <path d="M64 73 L91 83" stroke="#e63946" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M136 73 L109 83" stroke="#e63946" stroke-width="4.5" stroke-linecap="round"/>
+          <!-- Angry Flushed Cheeks -->
+          <ellipse cx="64" cy="99" rx="8" ry="4.5" fill="#e63946" opacity="0.5"/>
+          <ellipse cx="136" cy="99" rx="8" ry="4.5" fill="#e63946" opacity="0.5"/>
+          <!-- Nose & Grumpy Frown -->
+          <ellipse cx="100" cy="95" rx="5.5" ry="3.8" fill="#2b1b24"/>
+          <path d="M89 107 Q100 98 111 107" fill="none" stroke="#2b1b24" stroke-width="3" stroke-linecap="round"/>
+          <!-- Pulsing Comic Anger Mark on Forehead -->
+          <g class="anger-vein" stroke="#e63946" stroke-width="3" fill="none" stroke-linecap="round">
+            <path d="M138 48 Q143 54 138 60"/>
+            <path d="M152 48 Q147 54 152 60"/>
+            <path d="M139 47 Q145 52 151 47"/>
+            <path d="M139 61 Q145 56 151 61"/>
+          </g>
+        `;
+      } else if (mood === 'happy') {
+        faceSVG = `
+          <!-- Crescent Joyful Eyes (^ ^) -->
+          <path d="M68 85 Q78 73 88 85" fill="none" stroke="#2b1b24" stroke-width="3.6" stroke-linecap="round"/>
+          <path d="M112 85 Q122 73 132 85" fill="none" stroke="#2b1b24" stroke-width="3.6" stroke-linecap="round"/>
+          <!-- Bright Pink Cheeks -->
+          <ellipse cx="63" cy="96" rx="9.5" ry="5.5" fill="#ff758f" opacity="0.8"/>
+          <ellipse cx="137" cy="96" rx="9.5" ry="5.5" fill="#ff758f" opacity="0.8"/>
+          <!-- Nose & Wide Happy Smile -->
+          <ellipse cx="100" cy="93" rx="5.5" ry="3.8" fill="#2b1b24"/>
+          <path d="M88 99 Q100 114 112 99 Z" fill="#ff4d79" stroke="#2b1b24" stroke-width="2.4" stroke-linejoin="round"/>
+          <!-- Floating Hearts Around Panda -->
+          <text x="26" y="64" font-size="18" class="panda-floating-heart">💖</text>
+          <text x="156" y="58" font-size="16" class="panda-floating-heart delay-1">💕</text>
+          <text x="34" y="102" font-size="15" class="panda-floating-heart delay-2">✨</text>
+        `;
+      }
+
+      // Arms & Optional Held Heart
+      let armsAndHeartSVG = '';
+      if (mood === 'happy') {
+        armsAndHeartSVG = `
+          <ellipse cx="48" cy="118" rx="13" ry="20" fill="#2b1b24" class="happy-arm-left"/>
+          <ellipse cx="152" cy="118" rx="13" ry="20" fill="#2b1b24" class="happy-arm-right"/>
+        `;
+      } else if (holdHeart) {
+        armsAndHeartSVG = `
+          <ellipse cx="66" cy="142" rx="12" ry="17" fill="#2b1b24" transform="rotate(-25 66 142)"/>
+          <ellipse cx="134" cy="142" rx="12" ry="17" fill="#2b1b24" transform="rotate(25 134 142)"/>
+          <g transform="translate(81, 127)">
+            <path d="M19 34 C19 34 2 22 2 11 C2 5 7 1 12 1 C15.5 1 18 3 19 5.5 C20 3 22.5 1 26 1 C31 1 36 5 36 11 C36 22 19 34 19 34 Z"
+                  fill="#ff4d79" stroke="#ffffff" stroke-width="2"/>
+          </g>
+        `;
+      } else {
+        armsAndHeartSVG = `
+          <ellipse cx="58" cy="138" rx="12" ry="18" fill="#2b1b24" transform="rotate(20 58 138)"/>
+          <ellipse cx="142" cy="138" rx="12" ry="18" fill="#2b1b24" transform="rotate(-20 142 138)"/>
+        `;
+      }
+
+      return `
+        <div class="panda-stage">
+          <svg class="panda-svg ${animClass}" viewBox="0 0 200 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cute Panda Mascot">
+            <!-- Ears -->
+            <circle cx="56" cy="48" r="18" fill="#2b1b24"/>
+            <circle cx="144" cy="48" r="18" fill="#2b1b24"/>
+            <circle cx="56" cy="48" r="8" fill="#ffb3c6" opacity="0.55"/>
+            <circle cx="144" cy="48" r="8" fill="#ffb3c6" opacity="0.55"/>
+
+            <!-- Chubby Body -->
+            <ellipse cx="100" cy="142" rx="44" ry="36" fill="#ffffff" stroke="#f3d5df" stroke-width="2.5"/>
+            <ellipse cx="100" cy="145" rx="28" ry="22" fill="#fff0f5"/>
+
+            <!-- Cute Feet -->
+            <ellipse cx="74" cy="173" rx="15" ry="10" fill="#2b1b24"/>
+            <ellipse cx="126" cy="173" rx="15" ry="10" fill="#2b1b24"/>
+            <circle cx="74" cy="173" r="5" fill="#ffb3c6"/>
+            <circle cx="126" cy="173" r="5" fill="#ffb3c6"/>
+
+            <!-- Head -->
+            <ellipse cx="100" cy="86" rx="54" ry="46" fill="#ffffff" stroke="#f3d5df" stroke-width="2.5"/>
+
+            ${crownSVG}
+            ${faceSVG}
+            ${armsAndHeartSVG}
+          </svg>
+        </div>
+      `;
+    }
+
+    /* ==========================================================================
+       4. CELEBRATION FIREWORKS & HEART CONFETTI CANVAS ENGINE
+       ========================================================================== */
+    const canvas = document.getElementById('celebration-canvas');
+    const ctx = canvas.getContext('2d');
+    let celebrationActive = false;
+    let particles = [];
+    let fireworkInterval = null;
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    function spawnFireworkBurst(x, y) {
+      const colors = ['#ff4d79', '#ff8fab', '#ffd166', '#ff0a54', '#c77dff', '#ffffff'];
+      const count = 52;
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.2;
+        const speed = 2.4 + Math.random() * 5.2;
+        particles.push({
+          type: 'spark',
+          x,
+          y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          alpha: 1,
+          decay: 0.013 + Math.random() * 0.012,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          size: 2.5 + Math.random() * 2.5
+        });
+      }
+    }
+
+    function spawnConfettiBurst() {
+      const colors = ['#ff4d79', '#ff758f', '#ffb3c6', '#ffd166', '#ff0a54'];
+      for (let i = 0; i < 85; i++) {
+        particles.push({
+          type: Math.random() > 0.35 ? 'heart' : 'confetti',
+          x: Math.random() * canvas.width,
+          y: -20 - Math.random() * 140,
+          vx: (Math.random() - 0.5) * 3.2,
+          vy: 2.2 + Math.random() * 3.4,
+          rotation: Math.random() * Math.PI * 2,
+          vRot: (Math.random() - 0.5) * 0.09,
+          alpha: 1,
+          decay: 0.0045 + Math.random() * 0.004,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          size: 8 + Math.random() * 8
+        });
+      }
+    }
+
+    function drawHeartShape(x, y, size, color, alpha, rotation) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(rotation);
+      ctx.globalAlpha = Math.max(0, alpha);
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      const topCurveHeight = size * 0.3;
+      ctx.moveTo(0, topCurveHeight);
+      ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, topCurveHeight);
+      ctx.bezierCurveTo(-size / 2, (size + topCurveHeight) / 2, 0, (size + topCurveHeight) / 1.35, 0, size);
+      ctx.bezierCurveTo(0, (size + topCurveHeight) / 1.35, size / 2, (size + topCurveHeight) / 2, size / 2, topCurveHeight);
+      ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, topCurveHeight);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function animateCelebrationLoop() {
+      if (!celebrationActive && particles.length === 0) return;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.alpha -= p.decay;
+
+        if (p.type === 'spark') {
+          p.vy += 0.065; // gravity
+          p.vx *= 0.985;
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, p.alpha);
+          ctx.fillStyle = p.color;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        } else if (p.type === 'heart') {
+          p.rotation += p.vRot;
+          p.x += Math.sin(p.y * 0.03) * 0.8;
+          drawHeartShape(p.x, p.y, p.size, p.color, p.alpha, p.rotation);
+        } else {
+          p.rotation += p.vRot;
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rotation);
+          ctx.globalAlpha = Math.max(0, p.alpha);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.size / 2, -p.size / 4, p.size, p.size / 2);
+          ctx.restore();
+        }
+
+        if (p.alpha <= 0 || p.y > canvas.height + 50) {
+          particles.splice(i, 1);
+        }
+      }
+
+      requestAnimationFrame(animateCelebrationLoop);
+    }
+
+    function startCelebration() {
+      celebrationActive = true;
+      spawnConfettiBurst();
+      spawnFireworkBurst(canvas.width * 0.26, canvas.height * 0.28);
+      spawnFireworkBurst(canvas.width * 0.74, canvas.height * 0.26);
+      setTimeout(() => spawnFireworkBurst(canvas.width * 0.5, canvas.height * 0.2), 380);
+
+      if (fireworkInterval) clearInterval(fireworkInterval);
+      fireworkInterval = setInterval(() => {
+        if (!celebrationActive) return;
+        const rx = canvas.width * (0.16 + Math.random() * 0.68);
+        const ry = canvas.height * (0.14 + Math.random() * 0.36);
+        spawnFireworkBurst(rx, ry);
+        if (Math.random() > 0.55) spawnConfettiBurst();
+      }, 1350);
+
+      animateCelebrationLoop();
+    }
+
+    function stopCelebration() {
+      celebrationActive = false;
+      if (fireworkInterval) {
+        clearInterval(fireworkInterval);
+        fireworkInterval = null;
+      }
+      particles = [];
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+
+    /* ==========================================================================
+       5. STORY STATE MACHINE & INTERACTIONS
+       ========================================================================== */
+    const storyCard = document.getElementById('story-card');
+
+    const storySteps = [
+      {
+        badge: 'VIP Royal Access 👑',
+        title: 'Welcome, One & Only Pookie Toxic Queen!',
+        text: 'Access granted! Shuvo built this little corner of the universe exclusively for you—his favorite person, his royal drama queen, and the prettiest soul he knows.'
+      },
+      {
+        badge: 'Chapter 1 • Pure Radiance ✨',
+        title: 'Breathtakingly Beautiful',
+        text: 'Shuvo wants you to know that you are <span class="story-highlight">breathtakingly beautiful</span>—inside and out. Just being around you, hearing your voice, or seeing your smile makes him genuinely happy.'
+      },
+      {
+        badge: 'Chapter 2 • Your Sweet Secret 🍓',
+        title: 'Only Pretending to Be "Toxic"',
+        text: 'Let’s be honest: you only <span class="story-highlight">pretend to be toxic</span>! Beneath that cute, sassy, playful act, you have never shown Shuvo any real toxicity—only pure sweetness and warmth.'
+      },
+      {
+        badge: 'Chapter 3 • Shuvo’s Safe Place 💖',
+        title: 'You Melt Away Every Bad Day',
+        text: 'Whenever Shuvo feels stressed, angry, or down, <span class="story-highlight">your cuteness takes away all his anger and sadness</span> in an instant. Without even trying, you have completely stolen his heart.'
+      }
+    ];
+
+    const beggingMessages = [
+      'Wait—wrong button! 🥺',
+      'My panda paws are trembling, press YES! 🐼💔',
+      'Error 404: "No" not found for Pookie Queen! 👑',
+      'Pleaseeee? Shuvo really adores you! ✨',
+      'You can’t catch this button, just tap YES! 💕',
+      'Even the NO button knows you like Shuvo! 😉'
+    ];
+
+    let appState = {
+      stage: 'stage1', // 'stage1' | 'stage1_rejected' | 'stage2' | 'stage3' | 'stage4_accepted'
+      storyIndex: 0,
+      dodgeCount: 0,
+      yesScale: 1
+    };
+
+    function cleanupDetachedNoButton() {
+      const detached = document.getElementById('detached-no-btn');
+      if (detached) detached.remove();
+    }
+
+    function renderStage() {
+      cleanupDetachedNoButton();
+      storyCard.classList.remove('angry-mode', 'celebrate-mode');
+
+      // STAGE 1: IDENTITY CHECK
+      if (appState.stage === 'stage1') {
+        storyCard.innerHTML = `
+          <div class="stage-content">
+            ${renderPandaSVG({ mood: 'idle', crown: true, holdHeart: false })}
+            <div class="badge-pill">👑 Royal Identity Verification</div>
+            <h1>Are you the Pookie Toxic Queen?</h1>
+            <p class="story-text">
+              Hold on! Before I unlock Shuvo's secret message, I need to make sure you're the right person.
+            </p>
+            <div class="btn-group">
+              <button id="btn-id-yes" class="btn btn-primary">YES, that's me! 👑</button>
+              <button id="btn-id-no" class="btn btn-secondary">NO</button>
+            </div>
+          </div>
+        `;
+
+        document.getElementById('btn-id-yes').addEventListener('click', () => {
+          recordInteraction('IDENTITY_CONFIRMED', 'Confirmed identity as Pookie Toxic Queen');
+          romanticAudio.startFadeIn();
+          appState.stage = 'stage2';
+          appState.storyIndex = 0;
+          renderStage();
+        });
+
+        document.getElementById('btn-id-no').addEventListener('click', () => {
+          recordInteraction('IDENTITY_REJECTED', 'Clicked NO on Identity Check');
+          appState.stage = 'stage1_rejected';
+          renderStage();
+        });
+        return;
+      }
+
+      // STAGE 1B: ANGRY REJECTION SCREEN
+      if (appState.stage === 'stage1_rejected') {
+        storyCard.classList.add('angry-mode');
+        storyCard.innerHTML = `
+          <div class="stage-content">
+            ${renderPandaSVG({ mood: 'angry', crown: false, holdHeart: false })}
+            <div class="badge-pill angry-badge">🚨 INTRUDER ALERT 🚨</div>
+            <h1 style="color: #b91c1c;">GRRR! GET OUT!</h1>
+            <p class="story-text" style="color: #7f1d1d; font-weight: 500;">
+              This place is <strong>ONLY</strong> for Shuvo's Pookie Toxic Queen! No unauthorized visitors allowed!
+            </p>
+            <div class="btn-group">
+              <button id="btn-retry-id" class="btn btn-danger-outline">Wait, it's me! Let me try again 🙈</button>
+            </div>
+          </div>
+        `;
+
+        document.getElementById('btn-retry-id').addEventListener('click', () => {
+          appState.stage = 'stage1';
+          renderStage();
+        });
+        return;
+      }
+
+      // STAGE 2: 4-STEP VIP STORY CARDS
+      if (appState.stage === 'stage2') {
+        const current = storySteps[appState.storyIndex];
+        const dotsHTML = storySteps
+          .map((_, idx) => {
+            const cls =
+              idx === appState.storyIndex ? 'active' :
+              idx < appState.storyIndex ? 'completed' : '';
+            return `<span class="step-dot ${cls}"></span>`;
+          })
+          .join('');
+
+        storyCard.innerHTML = `
+          <div class="stage-content">
+            ${renderPandaSVG({
+              mood: 'idle',
+              crown: true,
+              holdHeart: appState.storyIndex === 0 || appState.storyIndex === 3
+            })}
+            <div class="step-dots" aria-label="Step ${appState.storyIndex + 1} of 4">${dotsHTML}</div>
+            <div class="badge-pill">${current.badge}</div>
+            <h2>${current.title}</h2>
+            <p class="story-text">${current.text}</p>
+            <div class="btn-group">
+              <button id="btn-story-back" class="btn btn-secondary">← Back</button>
+              <button id="btn-story-next" class="btn btn-primary">
+                ${appState.storyIndex === storySteps.length - 1 ? 'One Big Question... 💖' : 'Next →'}
+              </button>
+            </div>
+          </div>
+        `;
+
+        document.getElementById('btn-story-back').addEventListener('click', () => {
+          if (appState.storyIndex > 0) {
+            appState.storyIndex--;
+            renderStage();
+          } else {
+            appState.stage = 'stage1';
+            renderStage();
+          }
+        });
+
+        document.getElementById('btn-story-next').addEventListener('click', () => {
+          if (appState.storyIndex < storySteps.length - 1) {
+            appState.storyIndex++;
+            renderStage();
+          } else {
+            appState.stage = 'stage3';
+            appState.dodgeCount = 0;
+            appState.yesScale = 1;
+            renderStage();
+          }
+        });
+        return;
+      }
+
+      // STAGE 3: THE PROPOSAL WITH RUNAWAY NO BUTTON
+      if (appState.stage === 'stage3') {
+        const beggingText = appState.dodgeCount > 0
+          ? beggingMessages[(appState.dodgeCount - 1) % beggingMessages.length]
+          : '';
+
+        storyCard.innerHTML = `
+          <div class="stage-content">
+            ${renderPandaSVG({ mood: 'idle', crown: true, holdHeart: true })}
+            <div class="badge-pill">💌 Moment of Truth</div>
+            <h1>Do you like Shuvo?</h1>
+            <p class="story-text" style="margin-bottom: 14px;">
+              Be honest, Pookie Toxic Queen... my panda heart is waiting!
+            </p>
+            <div id="begging-container">
+              ${beggingText ? `<div class="begging-bubble">${beggingText}</div>` : ''}
+            </div>
+            <div class="btn-group" id="proposal-btn-group">
+              <button id="btn-prop-yes" class="btn btn-primary" style="transform: scale(${appState.yesScale});">
+                YES 💖
+              </button>
+              <button id="btn-prop-no" class="btn btn-secondary">NO</button>
+            </div>
+          </div>
+        `;
+
+        const yesBtn = document.getElementById('btn-prop-yes');
+        const noBtn = document.getElementById('btn-prop-no');
+
+        yesBtn.addEventListener('click', () => {
+          cleanupDetachedNoButton();
+          romanticAudio.fadeOutAndStop();
+          recordInteraction('PROPOSAL_ACCEPTED', 'Clicked YES to "Do you like Shuvo?" 💖');
+          appState.stage = 'stage4_accepted';
+          renderStage();
+          startCelebration();
+        });
+
+        // Dodge handler for both mouse hover and mobile touch/click
+        const dodgeHandler = (e) => {
+          if (e) {
+            e.preventDefault();
+            e.stopPropagation();
+          }
+          appState.dodgeCount++;
+          appState.yesScale = Math.min(1.58, 1 + appState.dodgeCount * 0.085);
+
+          recordInteraction(
+            'NO_BUTTON_DODGED',
+            `Tried to press NO (Attempt #${appState.dodgeCount})`
+          );
+
+          // Update YES scale and Panda begging dialogue
+          yesBtn.style.transform = `scale(${appState.yesScale})`;
+          const msg = beggingMessages[(appState.dodgeCount - 1) % beggingMessages.length];
+          const begContainer = document.getElementById('begging-container');
+          if (begContainer) {
+            begContainer.innerHTML = `<div class="begging-bubble">${msg}</div>`;
+          }
+
+          // Move NO button to body so fixed coordinates aren't clipped by backdrop-filter
+          let activeNo = document.getElementById('detached-no-btn');
+          if (!activeNo) {
+            activeNo = noBtn;
+            activeNo.id = 'detached-no-btn';
+            document.body.appendChild(activeNo);
+            activeNo.classList.add('btn-runaway-active');
+          }
+
+          moveButtonToSafePosition(activeNo, yesBtn);
+        };
+
+        noBtn.addEventListener('mouseenter', dodgeHandler);
+        noBtn.addEventListener('touchstart', dodgeHandler, { passive: false });
+        noBtn.addEventListener('click', dodgeHandler);
+        return;
+      }
+
+      // STAGE 4: CELEBRATION & FINAL LOVE NOTE
+      if (appState.stage === 'stage4_accepted') {
+        storyCard.classList.add('celebrate-mode');
+        storyCard.innerHTML = `
+          <div class="stage-content">
+            ${renderPandaSVG({ mood: 'happy', crown: true, holdHeart: false })}
+            <div class="badge-pill">🎉 SHE SAID YES! 🎉</div>
+            <h1>Yay!! Best Day Ever! 💖</h1>
+            <div class="love-letter-box">
+              <p>
+                My dearest <strong>Pookie Toxic Queen</strong>,
+              </p>
+              <p>
+                You have no idea how genuinely happy I feel just being around you. Even though you love to pretend to be "toxic," you have never shown me any real toxicity—only pure sweetness, warmth, and the prettiest smile in the world.
+              </p>
+              <p>
+                Whenever I feel stressed, angry, or down, your cuteness instantly takes away all my anger and sadness. Thank you for being my happiness and stealing my heart completely.
+              </p>
+              <div class="letter-signature">— Forever yours, Shuvo 💖</div>
+            </div>
+            <button id="btn-replay-story" class="btn btn-subtle">↻ Replay Story</button>
+          </div>
+        `;
+
+        document.getElementById('btn-replay-story').addEventListener('click', () => {
+          stopCelebration();
+          appState.stage = 'stage1';
+          appState.storyIndex = 0;
+          appState.dodgeCount = 0;
+          appState.yesScale = 1;
+          renderStage();
+        });
+      }
+    }
+
+    // Calculate safe random viewport coordinates avoiding YES button, card center, and corner icons
+    function moveButtonToSafePosition(btnEl, yesBtnEl) {
+      const vw = window.innerWidth;
+      const vh = window.innerHeight;
+      const btnRect = btnEl.getBoundingClientRect();
+      const btnW = btnRect.width || 88;
+      const btnH = btnRect.height || 48;
+
+      const yesRect = yesBtnEl ? yesBtnEl.getBoundingClientRect() : { left: -999, right: -999, top: -999, bottom: -999 };
+      const margin = 20;
+      const bottomSafeZone = 82; // keep clear of bottom corner buttons
+
+      const minX = margin;
+      const maxX = Math.max(margin + 10, vw - btnW - margin);
+      const minY = margin;
+      const maxY = Math.max(margin + 10, vh - btnH - bottomSafeZone);
+
+      let chosenX = minX;
+      let chosenY = minY;
+
+      for (let attempt = 0; attempt < 35; attempt++) {
+        const candidateX = minX + Math.random() * (maxX - minX);
+        const candidateY = minY + Math.random() * (maxY - minY);
+
+        const overlapsYes =
+          candidateX < yesRect.right + 28 &&
+          candidateX + btnW > yesRect.left - 28 &&
+          candidateY < yesRect.bottom + 28 &&
+          candidateY + btnH > yesRect.top - 28;
+
+        if (!overlapsYes) {
+          chosenX = candidateX;
+          chosenY = candidateY;
+          break;
+        }
+      }
+
+      btnEl.style.left = `${Math.round(chosenX)}px`;
+      btnEl.style.top = `${Math.round(chosenY)}px`;
+    }
+
+    /* ==========================================================================
+       6. AMBIENT FLOATING HEARTS & SPARKLES GENERATOR
+       ========================================================================== */
+    function initAmbientBackground() {
+      const container = document.getElementById('ambient-layer');
+      const symbols = ['💖', '💕', '✨', '🌸', '💗', '⭐'];
+      const count = 22;
+
+      for (let i = 0; i < count; i++) {
+        const el = document.createElement('span');
+        el.className = 'floating-particle';
+        el.textContent = symbols[i % symbols.length];
+        el.style.left = `${Math.random() * 96}%`;
+        el.style.fontSize = `${12 + Math.random() * 14}px`;
+        el.style.animationDuration = `${9 + Math.random() * 11}s`;
+        el.style.animationDelay = `${-Math.random() * 15}s`;
+        container.appendChild(el);
+      }
+    }
+
+    /* ==========================================================================
+       7. ADMIN PANEL MODAL CONTROLS & DASHBOARD RENDERING
+       ========================================================================== */
+    const adminModal = document.getElementById('admin-modal-backdrop');
+    const adminLockBtn = document.getElementById('admin-lock-btn');
+    const closeAdminBtn = document.getElementById('close-admin-btn');
+    const adminLoginForm = document.getElementById('admin-login-form');
+    const adminPassInput = document.getElementById('admin-password-input');
+    const adminErrorMsg = document.getElementById('admin-error-msg');
+    const adminAuthView = document.getElementById('admin-auth-view');
+    const adminDashboardView = document.getElementById('admin-dashboard-view');
+    const resetLogsBtn = document.getElementById('admin-reset-btn');
+    let resetConfirmTimeout = null;
+
+    adminLockBtn.addEventListener('click', () => {
+      adminModal.classList.add('open');
+      if (isAdminUnlocked) {
+        adminAuthView.style.display = 'none';
+        adminDashboardView.style.display = 'block';
+        fetchLatestLogs();
+      } else {
+        adminAuthView.style.display = 'block';
+        adminDashboardView.style.display = 'none';
+        adminErrorMsg.textContent = '';
+        adminPassInput.value = '';
+        setTimeout(() => adminPassInput.focus(), 80);
+      }
+    });
+
+    closeAdminBtn.addEventListener('click', () => {
+      adminModal.classList.remove('open');
+    });
+
+    adminModal.addEventListener('click', (e) => {
+      if (e.target === adminModal) {
+        adminModal.classList.remove('open');
+      }
+    });
+
+    adminLoginForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      adminErrorMsg.textContent = 'Verifying passcode...';
+      const valid = await verifyAdminPasswordBackend(adminPassInput.value);
+      if (valid) {
+        isAdminUnlocked = true;
+        adminErrorMsg.textContent = '';
+        adminAuthView.style.display = 'none';
+        adminDashboardView.style.display = 'block';
+        fetchLatestLogs();
+      } else {
+        adminErrorMsg.textContent = '❌ Incorrect passcode. Access denied!';
+        adminPassInput.value = '';
+        adminPassInput.focus();
+      }
+    });
+
+    document.getElementById('admin-refresh-btn').addEventListener('click', () => {
+      fetchLatestLogs();
+    });
+
+    resetLogsBtn.addEventListener('click', async () => {
+      if (!resetLogsBtn.classList.contains('confirming')) {
+        resetLogsBtn.classList.add('confirming');
+        resetLogsBtn.textContent = 'Confirm Reset?';
+        clearTimeout(resetConfirmTimeout);
+        resetConfirmTimeout = setTimeout(() => {
+          resetLogsBtn.classList.remove('confirming');
+          resetLogsBtn.textContent = '🗑 Reset Logs';
+        }, 3500);
+        return;
+      }
+
+      clearTimeout(resetConfirmTimeout);
+      resetLogsBtn.classList.remove('confirming');
+      resetLogsBtn.textContent = '🗑 Reset Logs';
+      await resetAllLogs();
+    });
+
+    function renderAdminDashboard(logs) {
+      const totalEl = document.getElementById('metric-total');
+      const dodgesEl = document.getElementById('metric-dodges');
+      const rejectsEl = document.getElementById('metric-rejects');
+      const statusBanner = document.getElementById('admin-status-banner');
+      const statusTitle = document.getElementById('admin-status-title');
+      const statusSub = document.getElementById('admin-status-sub');
+      const logListEl = document.getElementById('admin-log-list');
+
+      const dodges = logs.filter((l) => l.eventType === 'NO_BUTTON_DODGED').length;
+      const rejects = logs.filter((l) => l.eventType === 'IDENTITY_REJECTED').length;
+      const acceptedEvents = logs.filter((l) => l.eventType === 'PROPOSAL_ACCEPTED');
+      const latestYes = acceptedEvents.length > 0 ? acceptedEvents[acceptedEvents.length - 1] : null;
+
+      totalEl.textContent = String(logs.length);
+      dodgesEl.textContent = String(dodges);
+      rejectsEl.textContent = String(rejects);
+
+      if (latestYes) {
+        statusBanner.className = 'status-banner accepted';
+        statusTitle.textContent = '💖 SHE SAID YES!';
+        statusSub.textContent = `Accepted on ${latestYes.formattedTime} (${latestYes.device})`;
+      } else {
+        statusBanner.className = 'status-banner waiting';
+        statusTitle.textContent = '⏳ Awaiting her answer...';
+        statusSub.textContent = 'She has not clicked YES on the final proposal yet.';
+      }
+
+      if (logs.length === 0) {
+        logListEl.innerHTML = `<div class="empty-logs">No activity recorded yet. Share the link with Pookie Toxic Queen! 👑</div>`;
+        return;
+      }
+
+      logListEl.innerHTML = logs
+        .map((item) => {
+          const icon =
+            item.eventType === 'PROPOSAL_ACCEPTED' ? '💖' :
+            item.eventType === 'NO_BUTTON_DODGED' ? '🏃‍♀️' :
+            item.eventType === 'IDENTITY_REJECTED' ? '😡' : '👑';
+
+          return `
+            <div class="log-item">
+              <div class="log-left">
+                <span class="log-event-name">${icon} ${escapeHTML(item.details || item.eventType)}</span>
+                <span class="log-meta">${escapeHTML(item.formattedTime || '')}</span>
+              </div>
+              <span class="device-tag">${escapeHTML(item.device || 'Unknown')}</span>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+    /* ==========================================================================
+       8. INITIALIZE APP ON LOAD
+       ========================================================================== */
+    document.getElementById('audio-toggle-btn').addEventListener('click', () => {
+      romanticAudio.toggleMute();
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      initAmbientBackground();
+      renderStage();
+      initBackend();
+    });
+  </script>
+</body>
+</html>
